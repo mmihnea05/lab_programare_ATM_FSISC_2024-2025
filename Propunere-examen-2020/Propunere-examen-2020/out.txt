@@ -1,0 +1,10 @@
+file1.txt
+Aceasta este o linie,
+mai este inca o linie
+ultima linie.
+
+file3.txt
+cireasa para x fruct
+mai avem inca o pruna
+ananas cocos
+

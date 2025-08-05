@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "exercitii_pointeri_togan", "exercitii_pointeri_togan\exercitii_pointeri_togan.vcxproj", "{080811EB-5349-4EB0-B2DB-6C66B29BE008}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{080811EB-5349-4EB0-B2DB-6C66B29BE008}.Debug|x64.ActiveCfg = Debug|x64
+		{080811EB-5349-4EB0-B2DB-6C66B29BE008}.Debug|x64.Build.0 = Debug|x64
+		{080811EB-5349-4EB0-B2DB-6C66B29BE008}.Debug|x86.ActiveCfg = Debug|Win32
+		{080811EB-5349-4EB0-B2DB-6C66B29BE008}.Debug|x86.Build.0 = Debug|Win32
+		{080811EB-5349-4EB0-B2DB-6C66B29BE008}.Release|x64.ActiveCfg = Release|x64
+		{080811EB-5349-4EB0-B2DB-6C66B29BE008}.Release|x64.Build.0 = Release|x64
+		{080811EB-5349-4EB0-B2DB-6C66B29BE008}.Release|x86.ActiveCfg = Release|Win32
+		{080811EB-5349-4EB0-B2DB-6C66B29BE008}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {31A814DE-A22D-4E3A-9500-4CCF6600426B}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,70 @@
+Iată câteva probleme similare care implică lucrul cu șiruri de numere și cerințe de analiză pentru diferite tipuri de secvențe. Toate sunt formulate pentru a fi rezolvate în limbajul C standard:
+
+
+---
+
+Problema 1
+
+Descriere:
+Se citesc n numere naturale. Să se determine cea mai lungă secvență de numere consecutive care sunt egale.
+
+
+---
+
+Problema 2
+
+Descriere:
+Se citesc n numere naturale. Să se afișeze cea mai lungă secvență de numere consecutive strict descrescătoare.
+
+
+---
+
+Problema 3
+
+Descriere:
+Se citesc n numere naturale. Să se determine cea mai lungă secvență de numere consecutive care sunt pare.
+
+
+---
+
+Problema 4
+
+Descriere:
+Se citesc n numere naturale. Să se determine cea mai lungă secvență de numere consecutive care au suma cifrelor impară.
+
+
+---
+
+Problema 5
+
+Descriere:
+Se citesc n numere naturale. Să se determine dacă există o secvență strict crescătoare de lungime exact k, unde k este citit de la tastatură. Dacă există, să se afișeze acea secvență; în caz contrar, să se afișeze un mesaj corespunzător.
+
+
+---
+
+Problema 6
+
+Descriere:
+Se citesc n numere naturale. Să se afișeze toate secvențele de lungime maximă care sunt strict crescătoare.
+
+
+---
+
+Problema 7
+
+Descriere:
+Se citesc n numere naturale. Să se determine cea mai lungă secvență de numere consecutive care formează un șir palindromic (adică fiecare număr din secvență este un palindrom).
+
+
+---
+
+Problema 8
+
+Descriere:
+Se citesc n numere naturale. Să se determine cea mai lungă secvență de numere consecutive care au valoarea media aritmetică între ele egală cu un număr întreg citit de la tastatură.
+
+
+---
+
+Aceste probleme oferă o varietate de scenarii similare și sunt potrivite pentru a exersa analiza secvențelor și implementarea lor în limbajul C. Pot detalia soluții sau pseudocod pentru oricare dintre ele dacă este nevoie.

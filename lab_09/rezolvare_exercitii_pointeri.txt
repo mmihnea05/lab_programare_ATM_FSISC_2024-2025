@@ -1,0 +1,138 @@
+1. *pointer trebuie sa pointeze catre o adresa a unei variabile stocate in memorie
+    operatorul '&' are rolul de a accesa adresa unei variabile
+
+2. Pe sistemele pe 32 de biți, un pointer are dimensiunea de 4 octeți (32 de biți).
+   Pe sistemele pe 64 de biți, un pointer are dimensiunea de 8 octeți (64 de biți).
+   Dacă rulăm acest cod pe o arhitectură pe 64 de biți, atunci d și pd vor avea aceeași dimensiune (8 octeți).
+   Dacă rulăm codul pe o arhitectură pe 32 de biți, d va avea 8 octeți, iar pd va avea doar 4 octeți, deci dimensiunile lor vor fi diferite.
+
+3. corecte :  n = a, n = *pci,
+   gresite : *pci = 1, a = 2
+   corecta, dar inutila : pci ++
+
+4. corecte : cpi ++, cpi = &n 
+   gresite : n = cpi, *cpi = 1
+
+5. (adresa lui a[0]) : 10
+   (adresa lui a[1]) : 11
+   ....................
+   ....................
+   (adresa lui a[9]) : 19
+
+- adresele se afiseaza in formatul hexazecimal
+
+6. - se foloseste pretincrementarea 
+   (adresa lui a[0]) : 10 + 1
+   (adresa lui a[1]) : 11 + 1
+   ----------------------
+   ----------------------
+   (adresa lui a[9]) : 19 + 1
+
+  dupa bucla for, vectorul a va arata asa : 11, 12, 13, ... 20
+
+7. int a[10][10] <==> a, b, e
+
+8. nu este corect, nu se aloca memorie pentru s
+
+9. gresita : *s = "Ansi C";
+   corecte : char *s=”Test C”; , s=”Ansi C”;
+
+10. b
+
+11. c, d, e
+
+12. afis : 5 10 5 0
+    - pointerii x si y pointeaza catre adrese diferite!!!
+
+13. afis : 5 8
+
+14. d
+
+15. eronate : I, II, IV
+
+16. II
+
+17.  a = 8  afis : c) 7 8 8
+     b = 8  
+
+18. c)
+
+19. 	?? (a, d)
+
+20. b) int *q
+
+21. a) 1
+
+22. a) I
+
+23. d) niciuna
+
+24. e) niciuna
+
+25. e)
+
+26. 2[v] este echivalent cu v[2], d)
+
+27. c) valoarea intreaga 11
+
+28. *(*(a + i) + j) <--> a[i][j]
+
+    b), d)
+-->
+29. e)
+
+30. d) -3
+
+  0 1 2 3
+0 0 1 2 3
+1 1 2 3 4
+2 2 -1 4 5
+3 -3 -2 -1  6
+
+
+
+31. c)
+
+32. b, c
+
+33. z = 4, 5, 6, 7, 1,2,3 
+    i = 4
+    d)
+
+34. b) 30 12
+
+35. c) (*ptr)[1] = &y;
+
+36. a)
+
+37. x = y ---> x pointeaza unde pointeaza si y
+
+int *p;
+int x, y;
+a) p = &x; *p = y 
+--> p pointeaza catre adresa lui x din memorie 
+    valoarea la care p pointeaza se schimba in y
+
+
+38. a) 
+
+39. a)
+
+40. 100 * 101 = 10100, deci a)
+
+41. 100 + 101 = 201 a)
+
+42. a)
+
+43. a)
+
+44. p = 3
+    q = 3
+    
+b) 3.
+
+45. c) element = 3
+
+46. y : 0 1 2 3 4 5 6 7 8 9
+
+   d) ptr = 8

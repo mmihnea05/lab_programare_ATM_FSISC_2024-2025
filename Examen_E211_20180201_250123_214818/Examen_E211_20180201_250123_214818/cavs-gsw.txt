@@ -1,0 +1,29 @@
+G	23	Points	2
+G	23	Assist
+G	0	Rebound
+O	30	Rebound
+G	5	Assist
+G	26	Points	3
+O	35	Rebound
+O	23	Fault
+G	23	Rebound
+O	1	Assist
+G	23	Points	1
+G	0	Rebound
+O	1	Assist
+O	30	Assist
+O	11	Points	3
+G	5	Assist
+O	35	Rebound
+O	35	Assist
+G	23	Points	2
+G	5	Assist
+G	0	Rebound
+G	5	Assist
+O	30	Points	3
+O	35	Rebound
+O	23	Fault
+G	5	Assist
+O	23	Fault
+G	5	Assist
+O	35	Rebound

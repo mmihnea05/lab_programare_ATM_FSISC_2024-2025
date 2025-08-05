@@ -1,0 +1,8 @@
+The Lord of the Rings:The Fellowship of the rings,9.5,Elijah Wood,Ian McKellen
+Inglorious Bastards,8.8,Brad Pitt,Diane Kruger
+Inception,8.7,Leonardo DiCaprio,Tom Hardy
+Goodfellas,9.2,Joe Pesci,Robert DeNiro
+The Lord of the Rings:The Two Towers,9.5,Elijah Wood,Viggo Mortensen
+The Dark Knight Rises,8.5,Christian Bale,Tom Hardy
+Casino,7.8,Robert DeNiro,Joe Pesci
+The Lord of the Rings:The Return of the King,10,Ian McKellen,Orlando Bloom

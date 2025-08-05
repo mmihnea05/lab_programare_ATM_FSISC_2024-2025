@@ -1,0 +1,4 @@
+Filtru_ulei    25
+Ulei4L     230
+Filtru_aer   18
+Manopera   50

@@ -1,0 +1,2 @@
+Acest mesaj va fi criptat.
+Bine, asta daca voi reusi sa fac criptarea.

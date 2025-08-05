@@ -1,0 +1,7 @@
+Golden State Warriors
+30	Stephen	Curry
+35	Kevin	Durant
+23	Green	Draymond
+11	Klay	Thompson
+9	Andre	Iguodala
+1	JaVale	McGee

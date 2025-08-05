@@ -1,0 +1,5 @@
+Living 5.10 6.25 Complet
+DormitorMare 4.50 3.20 Mop
+Bucatarie 3.20 4.45 Mop
+DormitorMic 4.00 3.00 Aspirare
+Baie 2.50 3.00 Complet

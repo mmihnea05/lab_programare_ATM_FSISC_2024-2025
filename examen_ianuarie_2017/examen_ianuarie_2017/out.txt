@@ -1,0 +1,10 @@
+Numarul total de utilizatori este: 7
+Numarul de utilizatori al caror nume se repeta este: 2
+Numele utlizatorului cu mai multe parole este: mihnea
+Parolele sunt: 
+\';yt;Lju67
+yunhjthr5
+Numele utlizatorului cu mai multe parole este: ilinca
+Parolele sunt: 
+g\'T;6\i
+hyt6j;yPk

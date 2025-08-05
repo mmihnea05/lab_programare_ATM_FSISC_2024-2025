@@ -1,0 +1,3 @@
+PopescuTudor	FordMondeo	B111AAA	lucrare1.txt
+GeorgescuVasile	VWGolf	B13BBB	lucrare2.txt
+PopescuTudor	FordEscort	B222AAA	lucrare3.txt

@@ -1,0 +1,7 @@
+Cleveland Cavaliers
+23	Lebron	James
+26	Kyle	Korver
+0	Kevin	Love
+3	Isaiah	Thomas
+9	Dwayne	Wayde
+5	JR	Smith

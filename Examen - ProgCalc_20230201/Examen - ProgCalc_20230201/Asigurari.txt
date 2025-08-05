@@ -1,0 +1,3 @@
+Asigurare_partiala 700
+Asigurare_completa 1000
+Asigurare_vip 2500

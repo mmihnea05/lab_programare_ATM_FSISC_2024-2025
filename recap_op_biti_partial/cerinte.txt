@@ -1,0 +1,78 @@
+Sigur! Iată câteva probleme similare care implică operații pe biți și strategii ingenioase:
+
+
+---
+
+Problema 1:
+Fie două numere  și . Implementați un algoritm care calculează cât este  utilizând doar adunări și operații pe biți.
+Constrângere: Utilizați cât mai puține adunări posibile folosind proprietățile numerelor în baza 2.
+Hint: Descompuneți  în sumă de puteri ale lui 2 (reprezentarea binară).
+
+Exemplu:
+Pentru  și :
+ în binar este , deci .
+Calculați folosind operații pe biți și adunări.
+
+
+---
+
+Problema 2:
+Fie un număr  și un exponent . Calculați  (puterea a -a a lui ) folosind doar operații pe biți și adunări.
+Hint: Folosiți exponențiere rapidă prin ridicare la pătrat (square-and-multiply).
+
+Exemplu:
+Pentru  și :
+.
+
+
+---
+
+Problema 3:
+Fie un număr întreg pozitiv . Implementați o metodă pentru a verifica dacă  este o putere a lui 2 folosind doar operații pe biți.
+
+Exemplu:
+Pentru , returnați True.
+Pentru , returnați False.
+
+Hint: Un număr care este o putere a lui 2 are exact un singur bit set în reprezentarea sa binară.
+
+
+---
+
+Problema 4:
+Fie două numere  și . Găsiți suma lor utilizând doar operații pe biți (fără operatorul +).
+Hint: Folosiți o combinație de XOR și AND pentru a simula operația de adunare binară.
+
+Exemplu:
+Pentru  și :
+Reprezentările binare sunt:  și .
+Rezultatul: .
+
+
+---
+
+Problema 5:
+Fie două numere  și . Găsiți diferența lor  utilizând doar operații pe biți.
+Hint: Reprezentați  ca complementul față de 2 și adunați.
+
+Exemplu:
+Pentru  și :
+Reprezentările binare sunt:  și .
+. Folosiți complementul față de 2.
+
+
+---
+
+Problema 6:
+Fie două numere  și . Găsiți restul împărțirii  utilizând doar operații pe biți și adunări.
+
+Hint: Dacă  este o putere a lui 2,  poate fi calculat ca .
+
+Exemplu:
+Pentru  și :
+, deci .
+
+
+---
+
+Aceste probleme sunt concepute să dezvolte intuiția în utilizarea operațiilor pe biți pentru optimizare și rezolvare creativă. Dacă ai nevoie de explicații suplimentare pentru vreo problemă, sunt aici!

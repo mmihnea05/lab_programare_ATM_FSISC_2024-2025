@@ -1,0 +1,16 @@
+5
+Mercedes
+Lewis_Hamilton 37
+George_Russell 23
+Red_Bull
+Max_Verstappen 24
+Sergio_Perez 31
+McLaren
+Lando_Norris 22
+Daniel_Ricciardo 32
+Ferrari
+Charles_Leclerc 24
+Carlos_Sainz 27
+BMW
+Mosuc_Mihneaaeiou 23
+aeiou_Mihnea 18

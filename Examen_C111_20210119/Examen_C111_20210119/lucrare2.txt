@@ -1,0 +1,5 @@
+Discuri    640
+Lichid_frana   60
+Placute_frana    320
+Pompa_apa   564.25
+Manopera   200
